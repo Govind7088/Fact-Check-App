@@ -10,7 +10,7 @@ function App() {
     const formData = new FormData();
     formData.append("file", file);
 
-    const res = await axios.post("http://127.0.0.1:8000/upload", formData);
+    const res = await axios.post("https://fact-check-app-9zpr.onrender.com/upload", formData);
     setResults(res.data);
   };
 
